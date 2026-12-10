@@ -22,9 +22,44 @@ body{
         font-size: 3rem;
     }
 #disclaimer::before{
-    content:"Hello!";
-    background-color:skyblue;
-    height:200px;
+    content:"This is my zen, my garden.";
+    background-color:Darkblue;
+    height:100px;
 }
 
+#site-header{
+    display: flex;
+    flex-direction: row;
 
+}
+#site-header img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+#main #hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+#main #quick-links .quick-link-list{
+    display: grid;
+    grid;grid-template-rows: auto;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: 1.5rem;
+
+}
+
+#main #news .card-list{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+}
+
+#main #news .card-list img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
